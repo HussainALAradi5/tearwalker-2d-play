@@ -1,6 +1,6 @@
 # Tearwalker 2D: playtest build
 
-**[Play in the browser](https://hussainalaradi5.github.io/tearwalker-2d-play/)**, on a computer or a phone held sideways. The first load is about 57 MB, so use Wi-Fi on a phone. Sound starts with your first click or tap.
+**[Play in the browser](https://hussainalaradi5.github.io/tearwalker-2d-play/)**, on a computer or a phone held sideways. The first load is about 27 MB, so use Wi-Fi on a phone. Sound starts with your first click or tap.
 
 This is an early build of one district, Old Harbor. This repository holds only the exported web build; the game's source is private.
 
