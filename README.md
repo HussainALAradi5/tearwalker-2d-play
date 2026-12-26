@@ -2,7 +2,9 @@
 
 **[Play in the browser](https://hussainalaradi5.github.io/tearwalker-2d-play/)**, on a computer or a phone held sideways. The first load is about 27 MB, so use Wi-Fi on a phone. Sound starts with your first click or tap.
 
-This is an early build of one district, Old Harbor. This repository holds only the exported web build; the game's source is private.
+**[Download for Android](https://github.com/HussainALAradi5/tearwalker-2d-play/releases)** (an APK, about 85 MB): open the newest one on the phone, and allow your browser to install it.
+
+This is an early build of two districts, Old Harbor and Midtown. This repository holds only the exported builds; the game's source is private.
 
 ## What to try
 
